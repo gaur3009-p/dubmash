@@ -1,0 +1,38 @@
+# ── Core inference ──────────────────────────────────────────────────────────
+faster-whisper
+transformers
+torch
+torchaudio
+
+# ── ASR / VAD ───────────────────────────────────────────────────────────────
+silero-vad
+librosa
+soundfile
+
+# ── Translation ─────────────────────────────────────────────────────────────
+# NLLB local (current)
+sentencepiece
+sacremoses
+
+# Gemini streaming (Phase 2 upgrade — set GEMINI_API_KEY)
+google-generativeai>=0.7.0
+
+# ── TTS ─────────────────────────────────────────────────────────────────────
+# Current: Parler TTS (generic)
+parler-tts
+
+# Phase 1 upgrade: CosyVoice zero-shot cloning
+# cosyvoice  # install from: https://github.com/FunAudioLLM/CosyVoice
+
+# ── Streaming STT ────────────────────────────────────────────────────────────
+# Deepgram Nova-3 (Phase 2 upgrade — set DEEPGRAM_API_KEY)
+websockets
+deepgram-sdk
+
+# ── LiveKit transport (Phase 3 upgrade) ─────────────────────────────────────
+# livekit>=0.11.0
+# livekit-agents>=0.8.0
+
+# ── Utilities ───────────────────────────────────────────────────────────────
+numpy
+httpx

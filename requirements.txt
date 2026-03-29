@@ -1,0 +1,37 @@
+# ── Core ──────────────────────────────────────────────────────────────────────
+gradio>=4.0
+numpy
+soundfile
+librosa
+torch
+silero-vad
+
+# ── ASR ───────────────────────────────────────────────────────────────────────
+faster-whisper
+websockets         # Deepgram streaming WS
+deepgram-sdk       # optional: higher-level Deepgram client
+
+# ── Translation ───────────────────────────────────────────────────────────────
+transformers       # NLLB fallback
+sentencepiece      # NLLB tokenizer
+google-generativeai>=0.8.0   # Gemini 2.0 Flash (needs >=0.8 for 2.0 models)
+
+# ── TTS ───────────────────────────────────────────────────────────────────────
+# Primary fast TTS (replaces Parler as the default — ~150-300ms vs 8-15s)
+edge-tts>=6.1.9
+
+# Optional voice cloning (heavy, ~2-4s, but preserves speaker identity)
+# cosyvoice   # pip install cosyvoice  (see https://github.com/FunAudioLLM/CosyVoice)
+
+# Parler-TTS (original slow fallback, only loaded if edge-tts missing)
+# parler-tts
+# ai4bharat-parler-tts
+
+# ── Transport (optional LiveKit agent) ────────────────────────────────────────
+# livekit
+# livekit-agents
+
+# ── Audio conversion ──────────────────────────────────────────────────────────
+# ffmpeg must be installed system-wide for MP3→WAV conversion:
+#   apt-get install -y ffmpeg   (Colab / Linux)
+#   brew install ffmpeg          (macOS)
